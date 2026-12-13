@@ -889,7 +889,7 @@ function applyDock() {
 // ・移動方法：解説への移動（goExplanation）と同じ Sweep.moveTo(地点ID, {})
 // ・移動後：タグが画面の正面に来るように向きを合わせる
 
-const TAG_FACE_AFTER_MOVE = true;   // false にすると、向きの補正をしない
+const TAG_FACE_AFTER_MOVE = false;   // false にすると、向きの補正をしない
 const TAG_FACE_X_RATIO = 0.35;   // 向きを合わせたとき、タグを画面の左から何割の位置に置くか（0.5＝中央、小さいほど左）
 const TAG_FACE_SECONDS = 1.6;   // 視点を回す時間(秒)。移動（transitionTime: 1600）と同じにすると、同じ速さに感じる
 
